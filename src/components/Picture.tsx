@@ -25,7 +25,7 @@ export function Picture({ asset, alt, sizes = '100vw', priority, style, ...img }
         height={Math.round(w / a.ratio)}
         loading={priority ? 'eager' : 'lazy'}
         decoding="async"
-        fetchPriority={priority ? 'high' : undefined}
+        {...{ fetchpriority: priority ? 'high' : undefined }} // lowercase: React 18 doesn't know fetchPriority
         style={{ backgroundColor: a.color, backgroundImage: `url(${a.blur})`, backgroundSize: 'cover', ...style }}
         {...img}
       />
