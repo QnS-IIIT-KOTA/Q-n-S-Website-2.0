@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qnsiiitkota.vercel.app/sitemap.xml

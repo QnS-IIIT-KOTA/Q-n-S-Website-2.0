@@ -1,0 +1,14 @@
+node_modules
+dist
+test-results
+playwright-report
+*.tsbuildinfo
+.env*
+
+# source images are re-downloadable via `npm run assets:fetch`…
+assets-src/*
+# …except the scene captures, which only exist here
+!assets-src/media/
+assets-src/media/*
+!assets-src/media/hero-poster.png
+!assets-src/media/book-spread.png
